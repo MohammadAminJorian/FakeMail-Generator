@@ -1,13 +1,27 @@
-# ✉️ MAJ Email Manager
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Selenium-Automation-43B02A?style=for-the-badge&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-Automation-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)" alt="Selenium">   \<img src="[https://img.shields.io/badge/API-Mail.tm-6C63FF?style=for-the-badge](https://img.shields.io/badge/API-Mail.tm-6C63FF?style=for-the-badge)" alt="Mail.tm">   \<img src="[https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)" alt="License"> \</p>
+<h1 align="center">📬 TempMail Manager</h1>
 
-\<p align="center">   \<b>A lightweight email management tool built with Python.\</b>\<br>   Manage temporary mailboxes, monitor incoming messages, and automatically extract verification codes. \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Selenium-Automation-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium">
+  <img src="https://img.shields.io/badge/API-Mail.tm-6C63FF?style=for-the-badge" alt="Mail.tm">
+  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License">
+</p>
 
-\<p align="center">
-&#x20; \<a href="#-english">English\</a> •
-&#x20; \<a href="#-فارسی">فارسی\</a>
-\</p>
+<p align="center">
+  <b>A lightweight temporary email manager built with Python.</b>
+  <br>
+  Create temporary mailboxes, monitor incoming messages, and automatically extract verification codes.
+</p>
+
+<p align="center">
+  <a href="#-english">English</a>
+  &nbsp; • &nbsp;
+  <a href="#-فارسی">فارسی</a>
+</p>
+
+---
+
 
 ---
 
