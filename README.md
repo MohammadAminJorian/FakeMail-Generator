@@ -1,27 +1,10 @@
+# 📬 TempMail Manager
 
-<h1 align="center">📬 TempMail Manager</h1>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Selenium-Automation-43B02A?style=for-the-badge&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-Automation-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)" alt="Selenium">   \<img src="[https://img.shields.io/badge/API-Mail.tm-6C63FF?style=for-the-badge](https://img.shields.io/badge/API-Mail.tm-6C63FF?style=for-the-badge)" alt="Mail.tm"> \</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Selenium-Automation-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium">
-  <img src="https://img.shields.io/badge/API-Mail.tm-6C63FF?style=for-the-badge" alt="Mail.tm">
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License">
-</p>
+\<p align="center">   \<b>A lightweight temporary email manager built with Python.\</b>   \<br>   Create temporary mailboxes, monitor incoming messages, and automatically extract verification codes. \</p>
 
-<p align="center">
-  <b>A lightweight temporary email manager built with Python.</b>
-  <br>
-  Create temporary mailboxes, monitor incoming messages, and automatically extract verification codes.
-</p>
-
-<p align="center">
-  <a href="#-english">English</a>
-  &nbsp; • &nbsp;
-  <a href="#-فارسی">فارسی</a>
-</p>
-
----
-
+\<p align="center">   \<a href="#-english">English\</a>   \&nbsp; • \&nbsp;   \<a href="#-فارسی">فارسی\</a> \</p>
 
 ---
 
@@ -29,7 +12,7 @@
 
 ## 📌 Overview
 
-**Email Manager** is a Python-based application designed to simplify temporary email management.
+**TempMail Manager** is a Python-based application designed to simplify temporary email management.
 
 It integrates with the [Mail.tm API](https://mail.tm/) to create and access mailboxes, monitor incoming emails, and automatically extract OTP verification codes.
 
@@ -37,14 +20,14 @@ The application also supports optional browser integration through Selenium.
 
 ## ✨ Features
 
-- 📬 Create new email accounts.
+- 📬 Create new temporary email accounts.
 - 🔐 Login to previously saved mailboxes.
 - 📥 Automatically monitor incoming emails.
 - 🔎 Extract OTP and verification codes.
 - 🌐 Support for HTML and plain-text emails.
 - 🖥️ Optional Chrome browser integration.
 - 💾 Save mailbox information locally.
-- ⚡ Lightweight and simple command-line interface.
+- ⚡ Lightweight command-line interface.
 
 ## 🛠️ Technologies
 
@@ -58,8 +41,10 @@ The application also supports optional browser integration through Selenium.
 
 ## 📂 Project Structure
 
+All project files are located in the repository root:
+
 ```text
-Email-Manager/
+FakeMail-Generator/
 │
 ├── main.py
 ├── api_client.py
@@ -68,20 +53,18 @@ Email-Manager/
 ├── browser.py
 ├── config.py
 ├── requirements.txt
-├── .gitignore
-│
-└── accounts.json
+└── .gitignore
 ```
 
-> `accounts.json` is generated locally when the application saves mailbox information. It is excluded from version control.
+> `accounts.json` is generated locally when the application saves mailbox information. It is intentionally excluded from the repository to protect account credentials and authentication tokens.
 
 ## ⚙️ Installation
 
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Email-Manager.git
-cd Email-Manager
+git clone https://github.com/MohammadAminJorian/FakeMail-Generator.git
+cd FakeMail-Generator
 ```
 
 **2. Create a virtual environment**
@@ -119,7 +102,7 @@ python main.py
 After launching the application:
 
 1. Choose whether to create a new mailbox or access a saved one.
-2. Wait for the mailbox authentication process.
+2. Complete the mailbox authentication process.
 3. Choose whether to open the browser.
 4. The application will monitor incoming messages.
 5. Extracted verification codes will be displayed automatically.
@@ -137,17 +120,13 @@ After launching the application:
 - ChromeDriver must be compatible with your installed Chrome version.
 - This project is not affiliated with or endorsed by Mail.tm.
 
-## 📄 License
-
-This project is licensed under the MIT License.
-
 ---
 
 # 🇮🇷 فارسی
 
 ## 📌 معرفی پروژه
 
-**MAJ Email Manager** یک ابزار مدیریت ایمیل مبتنی بر پایتون است که با هدف ساده‌سازی مدیریت صندوق‌های ایمیل موقت توسعه داده شده است.
+**TempMail Manager** یک ابزار مدیریت ایمیل موقت مبتنی بر پایتون است که با هدف ساده‌سازی ساخت و مدیریت صندوق‌های ایمیل توسعه داده شده است.
 
 این برنامه با استفاده از API سرویس [Mail.tm](https://mail.tm/) امکان ساخت صندوق ایمیل، ورود به صندوق‌های ذخیره‌شده، بررسی خودکار پیام‌های دریافتی و استخراج کدهای تأیید (OTP) را فراهم می‌کند.
 
@@ -155,7 +134,7 @@ This project is licensed under the MIT License.
 
 ## ✨ امکانات
 
-- 📬 ساخت صندوق ایمیل جدید
+- 📬 ساخت صندوق ایمیل موقت جدید
 - 🔐 ورود به صندوق‌های ذخیره‌شده
 - 📥 بررسی خودکار ایمیل‌های دریافتی
 - 🔎 استخراج خودکار کدهای تأیید و OTP
@@ -176,8 +155,10 @@ This project is licensed under the MIT License.
 
 ## 📂 ساختار پروژه
 
+تمام فایل‌های پروژه مستقیماً در ریشه مخزن قرار دارند:
+
 ```text
-Email-Manager/
+FakeMail-Generator/
 │
 ├── main.py
 ├── api_client.py
@@ -186,20 +167,18 @@ Email-Manager/
 ├── browser.py
 ├── config.py
 ├── requirements.txt
-├── .gitignore
-│
-└── accounts.json
+└── .gitignore
 ```
 
-> فایل `accounts.json` هنگام اجرای برنامه به‌صورت محلی ایجاد می‌شود و در مخزن عمومی GitHub قرار نمی‌گیرد.
+> فایل `accounts.json` هنگام اجرای برنامه به‌صورت محلی ایجاد می‌شود و به دلیل وجود اطلاعات ورود و توکن‌های احراز هویت، در مخزن عمومی GitHub قرار نمی‌گیرد.
 
 ## ⚙️ نصب و راه‌اندازی
 
 **۱. دریافت پروژه**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Email-Manager.git
-cd MAJ-Email-Manager
+git clone https://github.com/MohammadAminJorian/FakeMail-Generator.git
+cd FakeMail-Generator
 ```
 
 **۲. ایجاد محیط مجازی**
@@ -209,6 +188,8 @@ python -m venv env
 ```
 
 **۳. فعال‌سازی محیط مجازی**
+
+در ویندوز:
 
 ```bash
 env\Scripts\activate
@@ -235,7 +216,7 @@ python main.py
 پس از اجرای برنامه:
 
 1. انتخاب ساخت صندوق جدید یا ورود به صندوق ذخیره‌شده
-2. انتظار برای احراز هویت صندوق
+2. تکمیل فرایند احراز هویت صندوق
 3. انتخاب باز شدن یا نشدن مرورگر
 4. بررسی خودکار پیام‌های دریافتی
 5. نمایش کدهای تأیید استخراج‌شده در ترمینال
@@ -253,26 +234,14 @@ python main.py
 - برای قابلیت مرورگر، نسخه ChromeDriver باید با نسخه Chrome نصب‌شده سازگار باشد.
 - این پروژه وابسته به Mail.tm نیست و تأیید رسمی آن را ندارد.
 
-## 📄 مجوز
-
-این پروژه تحت مجوز MIT منتشر شده است.
-
 ---
 
----
-
-<p align="center">
-  <b>TempMail Manager</b>
-  <br>
-  Built with Python ❤️
-</p>
-
-<p align="center">
-  <i>Programmer • Developer • Teacher</i>
-</p>
-
+\<p align="center">
+&#x20; \<b>TempMail Manager\</b>
+&#x20; \<br>
+&#x20; Built with Python 
 \</p>
 
 \<p align="center">
-&#x20; \<i>Programmer • Developer • Teacher\</i>
+&#x20; \<i>Programmer • Developer\</i>
 \</p>
