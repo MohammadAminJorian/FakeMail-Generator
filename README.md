@@ -29,7 +29,7 @@
 
 ## 📌 Overview
 
-**MAJ Email Manager** is a Python-based application designed to simplify temporary email management.
+**Email Manager** is a Python-based application designed to simplify temporary email management.
 
 It integrates with the [Mail.tm API](https://mail.tm/) to create and access mailboxes, monitor incoming emails, and automatically extract OTP verification codes.
 
@@ -59,7 +59,7 @@ The application also supports optional browser integration through Selenium.
 ## 📂 Project Structure
 
 ```text
-MAJ-Email-Manager/
+Email-Manager/
 │
 ├── main.py
 ├── api_client.py
@@ -80,8 +80,8 @@ MAJ-Email-Manager/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MAJ-Email-Manager.git
-cd MAJ-Email-Manager
+git clone https://github.com/YOUR_USERNAME/Email-Manager.git
+cd Email-Manager
 ```
 
 **2. Create a virtual environment**
@@ -177,7 +177,7 @@ This project is licensed under the MIT License.
 ## 📂 ساختار پروژه
 
 ```text
-MAJ-Email-Manager/
+Email-Manager/
 │
 ├── main.py
 ├── api_client.py
@@ -198,7 +198,7 @@ MAJ-Email-Manager/
 **۱. دریافت پروژه**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MAJ-Email-Manager.git
+git clone https://github.com/YOUR_USERNAME/Email-Manager.git
 cd MAJ-Email-Manager
 ```
 
