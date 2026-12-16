@@ -259,9 +259,18 @@ python main.py
 
 ---
 
-\<p align="center">
-&#x20; \<b>MAJ Email Manager\</b>\<br>
-&#x20; Built with Python ❤️
+---
+
+<p align="center">
+  <b>TempMail Manager</b>
+  <br>
+  Built with Python ❤️
+</p>
+
+<p align="center">
+  <i>Programmer • Developer • Teacher</i>
+</p>
+
 \</p>
 
 \<p align="center">
