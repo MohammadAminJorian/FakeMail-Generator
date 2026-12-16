@@ -1,10 +1,22 @@
 # 📬 TempMail Manager
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Selenium-Automation-43B02A?style=for-the-badge&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-Automation-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)" alt="Selenium">   \<img src="[https://img.shields.io/badge/API-Mail.tm-6C63FF?style=for-the-badge](https://img.shields.io/badge/API-Mail.tm-6C63FF?style=for-the-badge)" alt="Mail.tm"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Selenium-Automation-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium">
+  <img src="https://img.shields.io/badge/API-Mail.tm-6C63FF?style=for-the-badge" alt="Mail.tm">
+</p>
 
-\<p align="center">   \<b>A lightweight temporary email manager built with Python.\</b>   \<br>   Create temporary mailboxes, monitor incoming messages, and automatically extract verification codes. \</p>
+<p align="center">
+  <b>A lightweight temporary email manager built with Python.</b>
+  <br>
+  Create temporary mailboxes, monitor incoming messages, and automatically extract verification codes.
+</p>
 
-\<p align="center">   \<a href="#-english">English\</a>   \&nbsp; • \&nbsp;   \<a href="#-فارسی">فارسی\</a> \</p>
+<p align="center">
+  <a href="#-english">English</a>
+  &nbsp; • &nbsp;
+  <a href="#-فارسی">فارسی</a>
+</p>
 
 ---
 
@@ -27,21 +39,21 @@ The application also supports optional browser integration through Selenium.
 - 🌐 Support for HTML and plain-text emails.
 - 🖥️ Optional Chrome browser integration.
 - 💾 Save mailbox information locally.
-- ⚡ Lightweight command-line interface.
+- ⚡ Lightweight and simple command-line interface.
 
 ## 🛠️ Technologies
 
-| Technology  | Purpose                   |
-| ----------- | ------------------------- |
-| Python      | Core programming language |
-| Requests    | HTTP API communication    |
-| Selenium    | Browser automation        |
-| Mail.tm API | Temporary email service   |
-| JSON        | Local account storage     |
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Requests | HTTP API communication |
+| Selenium | Browser automation |
+| Mail.tm API | Temporary email service |
+| JSON | Local account storage |
 
 ## 📂 Project Structure
 
-All project files are located in the repository root:
+All project files are located directly in the repository root:
 
 ```text
 FakeMail-Generator/
@@ -56,7 +68,7 @@ FakeMail-Generator/
 └── .gitignore
 ```
 
-> `accounts.json` is generated locally when the application saves mailbox information. It is intentionally excluded from the repository to protect account credentials and authentication tokens.
+> `accounts.json` is generated locally when the application saves mailbox information. It is intentionally excluded from version control to protect account credentials and authentication tokens.
 
 ## ⚙️ Installation
 
@@ -145,13 +157,13 @@ After launching the application:
 
 ## 🛠️ فناوری‌های استفاده‌شده
 
-| فناوری      | کاربرد                  |
-| ----------- | ----------------------- |
-| Python      | زبان اصلی برنامه‌نویسی  |
-| Requests    | ارتباط با API           |
-| Selenium    | کنترل مرورگر            |
+| فناوری | کاربرد |
+|---|---|
+| Python | زبان اصلی برنامه‌نویسی |
+| Requests | ارتباط با API |
+| Selenium | کنترل مرورگر |
 | Mail.tm API | سرویس ارائه‌دهنده ایمیل |
-| JSON        | ذخیره‌سازی محلی اطلاعات |
+| JSON | ذخیره‌سازی محلی اطلاعات |
 
 ## 📂 ساختار پروژه
 
@@ -236,12 +248,12 @@ python main.py
 
 ---
 
-\<p align="center">
-&#x20; \<b>TempMail Manager\</b>
-&#x20; \<br>
-&#x20; Built with Python 
-\</p>
+<p align="center">
+  <b>TempMail Manager</b>
+  <br>
+  Built with Python
+</p>
 
-\<p align="center">
-&#x20; \<i>Programmer • Developer\</i>
-\</p>
+<p align="center">
+  <i>Programmer • Developer </i>
+</p>
