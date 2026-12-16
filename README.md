@@ -1,3 +1,4 @@
+
 # 📬 TempMail Manager
 
 <p align="center">
@@ -134,6 +135,34 @@ After launching the application:
 
 ---
 
+## 👨‍💻 Developer
+
+<p align="center">
+
+<strong>Mohammad Amin Jorian</strong>
+
+<br><br>
+
+<a href="https://github.com/MohammadAminJorian">
+  <img src="https://img.shields.io/badge/GitHub-MohammadAminJorian-181717?style=for-the-badge&logo=github" alt="GitHub">
+</a>
+
+<a href="https://mohammadaminjorian.github.io/Portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+</a>
+
+</p>
+
+---
+
+<p align="center">
+  <a href="#-فارسی">رفتن به نسخه فارسی</a>
+  &nbsp; • &nbsp;
+  <a href="#-english">Back to English</a>
+</p>
+
+---
+
 # 🇮🇷 فارسی
 
 ## 📌 معرفی پروژه
@@ -248,6 +277,26 @@ python main.py
 
 ---
 
+## 👨‍💻 توسعه‌دهنده
+
+<p align="center">
+
+<strong>Mohammad Amin Jorian</strong>
+
+<br><br>
+
+<a href="https://github.com/MohammadAminJorian">
+  <img src="https://img.shields.io/badge/GitHub-MohammadAminJorian-181717?style=for-the-badge&logo=github" alt="GitHub">
+</a>
+
+<a href="https://mohammadaminjorian.github.io/Portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-مشاهده%20Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+</a>
+
+</p>
+
+---
+
 <p align="center">
   <b>TempMail Manager</b>
   <br>
@@ -256,4 +305,12 @@ python main.py
 
 <p align="center">
   <i>Programmer • Developer </i>
+</p>
+
+---
+
+<p align="center">
+  <a href="#-english">رفتن به نسخه انگلیسی</a>
+  &nbsp; • &nbsp;
+  <a href="#-فارسی">بازگشت به ابتدای فارسی</a>
 </p>
